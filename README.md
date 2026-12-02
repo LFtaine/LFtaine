@@ -6,6 +6,7 @@
 - 👨‍💻 All of my projects are available at [https://github.com/LFtaine](https://github.com/LFtaine)
 
 - 📫 How to reach me **louisfontaine943@gmail.com**
+- My website : http://lftaine.fr/
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
