@@ -1,11 +1,11 @@
 <img width="512" height="512" alt="Image" src="https://github.com/user-attachments/assets/085744ca-2fa4-4775-89a2-8b9d6bc8065a" />
 
-<h1 align="center">Hi 👋, I'm Louis</h1>
+<h1 align="center">Hi , I'm Louis</h1>
 <h3 align="center">A french IT student</h3>
 
-- 👨‍💻 All of my projects are available at [https://github.com/LFtaine](https://github.com/LFtaine)
+-  All of my projects are available at [https://github.com/LFtaine](https://github.com/LFtaine)
 
-- 📫 How to reach me **louisfontaine943@gmail.com**
+-  How to reach me **louisfontaine943@gmail.com**
 - My website : http://lftaine.fr/
 
 <h3 align="left">Connect with me:</h3>
